@@ -1,0 +1,6 @@
+{
+  "name": "Volunteer Management System",
+  "description": "An elegant, interactive, and high-fidelity World Vision Rwanda Volunteer Connect portal with multi-role dashboards for Volunteers, Program Managers, and Administrators.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
